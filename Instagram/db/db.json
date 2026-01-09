@@ -1,0 +1,104 @@
+{
+  "posts": [
+    {
+      "id": 1,
+      "userId": 1,
+      "username": "john_doe",
+      "userProfilePic": "https://i.pravatar.cc/150?img=1",
+      "image": "https://picsum.photos/500/500?random=11",
+      "caption": "Morning vibes ☀️",
+      "likes": [2, 3],
+      "createdAt": "2026-01-09"
+    },
+    {
+      "id": 2,
+      "userId": 2,
+      "username": "emma_watson",
+      "userProfilePic": "https://i.pravatar.cc/150?img=2",
+      "image": "https://picsum.photos/500/500?random=12",
+      "caption": "Photography is love 📸",
+      "likes": [1],
+      "createdAt": "2026-01-08"
+    },
+    {
+      "id": 3,
+      "userId": 3,
+      "username": "alex_dev",
+      "userProfilePic": "https://i.pravatar.cc/150?img=3",
+      "image": "https://picsum.photos/500/500?random=13",
+      "caption": "React coding 💻🔥",
+      "likes": [3,3],
+      "createdAt": "2026-01-07"
+    }
+  ],
+  "profile":{
+      "id": 1,
+      "username": "john_doe",
+      "userProfilePic": "https://i.pravatar.cc/150?img=1"
+  },
+  "suggestions":[
+    {
+      "id": 1,
+      "username": "john_doe",
+      "userProfilePic": "https://i.pravatar.cc/150?img=1" 
+    },
+    {
+      "id": 2,
+      "username": "emma_watson",
+      "userProfilePic": "https://i.pravatar.cc/150?img=2"
+    },
+    {
+      "id": 3,
+      "username": "alex_dev",
+      "userProfilePic": "https://i.pravatar.cc/150?img=3"
+    },
+    {
+      "id": 4,
+      "username": "sarah_connor",
+      "userProfilePic": "https://i.pravatar.cc/150?img=4"
+    },
+    {
+      "id": 5,
+      "username": "mike_tyson",
+      "userProfilePic": "https://i.pravatar.cc/150?img=5"
+    }
+  ],
+  "stories": [
+    {
+      "id": 1,
+      "userId": 1,
+      "username": "john_doe",
+      "userProfilePic": "https://i.pravatar.cc/150?img=1",
+      "image": "/src/assets/s1.jpg",
+      "caption": "Morning vibes ☀️",
+      "createdAt": "2026-01-09",
+      "expiresAt": "2026-01-10",
+      "viewers": [2, 3],
+      "isActive": true
+    },
+    {
+      "id": 2,
+      "userId": 2,
+      "username": "emma_watson",
+      "userProfilePic": "https://i.pravatar.cc/150?img=2",
+      "image": "/src/assets/s2.webp",
+      "caption": "Photography time 📸",
+      "createdAt": "2026-01-09",
+      "expiresAt": "2026-01-10",
+      "viewers": [1],
+      "isActive": true
+    },
+    {
+      "id": 3,
+      "userId": 3,
+      "username": "alex_dev",
+      "userProfilePic": "https://i.pravatar.cc/150?img=3",
+      "image": "/src/assets/s3.jpg",
+      "caption": "React coding 💻🔥",
+      "createdAt": "2026-01-08",
+      "expiresAt": "2026-01-09",
+      "viewers": [],
+      "isActive": false
+    }
+  ]
+}
